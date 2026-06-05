@@ -1,7 +1,7 @@
 <p align="center">
   <h1 align="center">PG Back Web</h1>
   <p align="center">
-    <img align="center" width="70" src="https://raw.githubusercontent.com/eduardolat/pgbackweb/main/internal/view/static/images/logo.png"/>
+    <img align="center" width="70" src="https://raw.githubusercontent.com/ambyte/pgbackweb-plus/main/internal/view/static/images/logo.png"/>
   </p>
   <p align="center">
     🐘 Effortless PostgreSQL backups with a user-friendly web interface! 🌐💾
@@ -9,23 +9,23 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/eduardolat/pgbackweb/actions/workflows/ci.yaml?query=branch%3Amain">
-    <img src="https://github.com/eduardolat/pgbackweb/actions/workflows/ci.yaml/badge.svg" alt="CI Status"/>
+  <a href="https://github.com/ambyte/pgbackweb-plus/actions/workflows/publish-docker-image.yaml?query=branch%3Amain">
+    <img src="https://github.com/ambyte/pgbackweb-plus/actions/workflows/publish-docker-image.yaml/badge.svg" alt="CI Status"/>
   </a>
-  <a href="https://goreportcard.com/report/eduardolat/pgbackweb">
-    <img src="https://goreportcard.com/badge/eduardolat/pgbackweb" alt="Go Report Card"/>
+  <a href="https://goreportcard.com/report/ambyte/pgbackweb-plus">
+    <img src="https://goreportcard.com/badge/ambyte/pgbackweb-plus" alt="Go Report Card"/>
   </a>
-  <a href="https://github.com/eduardolat/pgbackweb/releases/latest">
-    <img src="https://img.shields.io/github/release/eduardolat/pgbackweb.svg" alt="Release Version"/>
+  <a href="https://github.com/ambyte/pgbackweb-plus/releases/latest">
+    <img src="https://img.shields.io/github/release/ambyte/pgbackweb-plus.svg" alt="Release Version"/>
   </a>
-  <a href="https://hub.docker.com/r/eduardolat/pgbackweb">
-    <img alt="Docker Pulls" src="https://img.shields.io/docker/pulls/eduardolat/pgbackweb"/>
+  <a href="https://github.com/users/ambyte/packages/container/package/pgbackweb-plus">
+    <img alt="GHCR" src="https://img.shields.io/badge/GHCR-Container%20Image-181717?logo=github"/>
   </a>
   <a href="LICENSE">
-    <img src="https://img.shields.io/github/license/eduardolat/pgbackweb.svg" alt="License"/>
+    <img src="https://img.shields.io/github/license/ambyte/pgbackweb-plus.svg" alt="License"/>
   </a>
-  <a href="https://github.com/eduardolat/pgbackweb">
-    <img src="https://img.shields.io/github/stars/eduardolat/pgbackweb?style=flat&label=github+stars"/>
+  <a href="https://github.com/ambyte/pgbackweb-plus">
+    <img src="https://img.shields.io/github/stars/ambyte/pgbackweb-plus?style=flat&label=github+stars"/>
   </a>
 </p>
 
@@ -44,14 +44,14 @@ Thank you to the following sponsors for supporting PG Back Web! Your contributio
   <tr>
     <td align="center">
       <a href="https://buymeacoffee.com/eduardolat">
-        <img src="https://raw.githubusercontent.com/eduardolat/pgbackweb/refs/heads/develop/internal/view/static/images/plus-circle.png" height="100" alt="Become a sponsor"/>
+        <img src="https://raw.githubusercontent.com/ambyte/pgbackweb-plus/refs/heads/develop/internal/view/static/images/plus-circle.png" height="100" alt="Become a sponsor"/>
         <br />
         Become a sponsor
       </a>
     </td>
     <td align="center">
       <a href="https://fetchgoat.com?utm_source=pgbackweb&utm_medium=referral&utm_campaign=sponsorship">
-        <img src="https://raw.githubusercontent.com/eduardolat/pgbackweb/refs/heads/develop/assets/sponsors/FetchGoat.png" height="100" alt="FetchGoat - Simplifying Logistics"/>
+        <img src="https://raw.githubusercontent.com/ambyte/pgbackweb-plus/refs/heads/develop/assets/sponsors/FetchGoat.png" height="100" alt="FetchGoat - Simplifying Logistics"/>
         <br />
         FetchGoat - Simplifying Logistics
       </a>
@@ -90,7 +90,7 @@ Here's an example of how you can run PG Back Web with Docker Compose, feel free 
 ```yaml
 services:
   pgbackweb:
-    image: eduardolat/pgbackweb:latest
+    image: ghcr.io/ambyte/pgbackweb-plus:latest
     ports:
       - "8085:8085" # Access the web interface at http://localhost:8085
     volumes:
@@ -140,7 +140,7 @@ You only need to configure the following environment variables:
 
 ## Screenshot
 
-<img src="https://raw.githubusercontent.com/eduardolat/pgbackweb/main/assets/screenshot.png" />
+<img src="https://raw.githubusercontent.com/ambyte/pgbackweb-plus/main/assets/screenshot.png" />
 
 ## Reset password
 
@@ -156,7 +156,7 @@ You should replace `<container_name_or_id>` with the name or ID of the PG Back W
 
 In this link you can see a list of features that have been confirmed for future updates:
 
-<a href="https://github.com/eduardolat/pgbackweb/issues?q=is%3Aissue+is%3Aopen+label%3A%22confirmed+next+step%22">
+<a href="https://github.com/ambyte/pgbackweb-plus/issues?q=is%3Aissue+is%3Aopen+label%3A%22confirmed+next+step%22">
   Next steps ⏭️
 </a>
 
@@ -170,14 +170,14 @@ In this link you can see a list of features that have been confirmed for future 
   <tr>
     <td align="center">
       <a href="https://buymeacoffee.com/eduardolat">
-        <img src="https://raw.githubusercontent.com/eduardolat/pgbackweb/refs/heads/develop/internal/view/static/images/plus-circle.png" height="150" alt="Become a gold sponsor"/>
+        <img src="https://raw.githubusercontent.com/ambyte/pgbackweb-plus/refs/heads/develop/internal/view/static/images/plus-circle.png" height="150" alt="Become a gold sponsor"/>
         <br />
         Become a gold sponsor
       </a>
     </td>
     <td align="center">
       <a href="https://fetchgoat.com?utm_source=pgbackweb&utm_medium=referral&utm_campaign=sponsorship">
-        <img src="https://raw.githubusercontent.com/eduardolat/pgbackweb/refs/heads/develop/assets/sponsors/FetchGoat.png" height="150" alt="FetchGoat - Simplifying Logistics"/>
+        <img src="https://raw.githubusercontent.com/ambyte/pgbackweb-plus/refs/heads/develop/assets/sponsors/FetchGoat.png" height="150" alt="FetchGoat - Simplifying Logistics"/>
         <br />
         FetchGoat - Simplifying Logistics
       </a>
@@ -191,7 +191,7 @@ In this link you can see a list of features that have been confirmed for future 
   <tr>
     <td align="center">
       <a href="https://buymeacoffee.com/eduardolat">
-        <img src="https://raw.githubusercontent.com/eduardolat/pgbackweb/refs/heads/develop/internal/view/static/images/plus-circle.png" height="100" alt="Become a silver sponsor"/>
+        <img src="https://raw.githubusercontent.com/ambyte/pgbackweb-plus/refs/heads/develop/internal/view/static/images/plus-circle.png" height="100" alt="Become a silver sponsor"/>
         <br />
         Become a silver sponsor
       </a>
@@ -205,7 +205,7 @@ In this link you can see a list of features that have been confirmed for future 
   <tr>
     <td align="center">
       <a href="https://buymeacoffee.com/eduardolat">
-        <img src="https://raw.githubusercontent.com/eduardolat/pgbackweb/refs/heads/develop/internal/view/static/images/plus-circle.png" height="80" alt="Become a bronze sponsor"/>
+        <img src="https://raw.githubusercontent.com/ambyte/pgbackweb-plus/refs/heads/develop/internal/view/static/images/plus-circle.png" height="80" alt="Become a bronze sponsor"/>
         <br />
         Become a bronze sponsor
       </a>
